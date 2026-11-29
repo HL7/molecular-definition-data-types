@@ -60,7 +60,6 @@ Please check the [complete list of Sequence examples](StructureDefinition-sequen
 The following examples illustrate instances of allele. In this example, the asserted state of the allele is different from the state of the context sequence at the given location. Note: the CG group is still determining how to best represent named alleles; therefore, the reference to the star allele in this example should be considered preliminary and subject to change.
 
 - [Example of Allele profile including slices for CYP2C19 position 1016](MolecularDefinition-example-allelesliced-cyp2c19-1016g.html)
-- [Example of Allele profile including slices for CYP2C19 position 1016 while leveraging contained resources](MolecularDefinition-example-allelesliced-cyp2c19-1016-cont.html)
 
 Please check the [complete list of Allele examples](StructureDefinition-allele-examples.html) for more examples
 
