@@ -103,8 +103,8 @@ menu:
 # resourceDefinition on instances, so these examples live as JSON in input/examples. Their
 # descriptions for the IG resource list are maintained here.
 resources:
-  MolecularDefinition/example-allelesliced-cyp2c19-1016-cont:
-    description: "Example of Allele profile including slices for CYP2C19 position 1016 while leveraging contained resources"
+  # MolecularDefinition/example-allelesliced-cyp2c19-1016-cont:
+  #   description: "Example of Allele profile including slices for CYP2C19 position 1016 while leveraging contained resources"
   MolecularDefinition/example-allelesliced-cyp2c19-1016g:
     description: "A simple Allele example showing a G at position 1016 on NM_000769.4, applicable to both CYP2C19*1.002 and CYP2C19*3.002"
   MolecularDefinition/example-allelesliced-cyp2c19-1b-1016g:
@@ -195,8 +195,8 @@ resources:
     description: "An upstream region extracted from a sequence"
   MolecularDefinition/example-sequence-cyp2c19-url:
     description: "Starting Sequence Resource: (CYP2C19), mRNA, NM_000769.4"
-  MolecularDefinition/example-sequence-fmr1-cgg-20x-edited-contained:
-    description: "A sequence example composed of 20x repeats of CGG sequence edited using contained resources"
+  # MolecularDefinition/example-sequence-fmr1-cgg-20x-edited-contained:
+  #   description: "A sequence example composed of 20x repeats of CGG sequence edited using contained resources"
   MolecularDefinition/example-sequence-fmr1-cgg-20x-edited-referenced:
     description: "A sequence example composed of 20x repeats of CGG sequence edited using referenced resources"
   MolecularDefinition/example-sequence-fmr1-cgg-20x-repeat:
