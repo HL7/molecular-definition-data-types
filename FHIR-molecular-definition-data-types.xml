@@ -35,7 +35,7 @@
 <artifact deprecated="true" id="CodeSystem/topology" key="CodeSystem-topology" name="Topology"/>
 <artifact deprecated="true" id="ValueSet/topology" key="ValueSet-topology" name="Topology ValueSet"/>
 <artifact id="StructureDefinition/variation" key="StructureDefinition-variation" name="Variation"/>
-<!-- <artifact id="MolecularDefinition/example-allelesliced-cyp2c19-1016-cont" key="MolecularDefinition-example-allelesliced-cyp2c19-1016-cont" name="example-allelesliced-cyp2c19-1016-cont"/> -->
+<artifact deprecated="true" id="MolecularDefinition/example-allelesliced-cyp2c19-1016-cont" key="MolecularDefinition-example-allelesliced-cyp2c19-1016-cont" name="example-allelesliced-cyp2c19-1016-cont"/>
 <artifact id="MolecularDefinition/example-allelesliced-cyp2c19-1016g" key="MolecularDefinition-example-allelesliced-cyp2c19-1016g" name="example-allelesliced-cyp2c19-1016g"/>
 <artifact id="MolecularDefinition/example-allelesliced-cyp2c19-1b-1016g" key="MolecularDefinition-example-allelesliced-cyp2c19-1b-1016g" name="example-allelesliced-cyp2c19-1b-1016g"/>
 <artifact id="MolecularDefinition/example-allelesliced-cyp2c19-1b-124t" key="MolecularDefinition-example-allelesliced-cyp2c19-1b-124t" name="example-allelesliced-cyp2c19-1b-124t"/>
@@ -94,7 +94,7 @@
 <artifact id="MolecularDefinition/example-sequence-cyp2c19-gene-region" key="MolecularDefinition-example-sequence-cyp2c19-gene-region" name="example-sequence-cyp2c19-gene-region"/>
 <artifact id="MolecularDefinition/example-sequence-cyp2c19-upstream-region" key="MolecularDefinition-example-sequence-cyp2c19-upstream-region" name="example-sequence-cyp2c19-upstream-region"/>
 <artifact id="MolecularDefinition/example-sequence-cyp2c19-url" key="MolecularDefinition-example-sequence-cyp2c19-url" name="example-sequence-cyp2c19-url"/>
-<!-- <artifact id="MolecularDefinition/example-sequence-fmr1-cgg-20x-edited-contained" key="MolecularDefinition-example-sequence-fmr1-cgg-20x-edited-contained" name="example-sequence-fmr1-cgg-20x-edited-contained"/> -->
+<artifact deprecated="true" id="MolecularDefinition/example-sequence-fmr1-cgg-20x-edited-contained" key="MolecularDefinition-example-sequence-fmr1-cgg-20x-edited-contained" name="example-sequence-fmr1-cgg-20x-edited-contained"/>
 <artifact id="MolecularDefinition/example-sequence-fmr1-cgg-20x-edited-referenced" key="MolecularDefinition-example-sequence-fmr1-cgg-20x-edited-referenced" name="example-sequence-fmr1-cgg-20x-edited-referenced"/>
 <artifact id="MolecularDefinition/example-sequence-fmr1-cgg-20x-repeat" key="MolecularDefinition-example-sequence-fmr1-cgg-20x-repeat" name="example-sequence-fmr1-cgg-20x-repeat"/>
 <artifact id="MolecularDefinition/example-sequence-hla000011" key="MolecularDefinition-example-sequence-hla000011" name="example-sequence-hla000011"/>
