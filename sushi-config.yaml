@@ -98,6 +98,7 @@ menu:
     Motivation: motivation.html
     Use Cases: use-cases.html
   Artifacts: artifacts.html
+  Change Log: changes.html
 
 # MolecularDefinition is an additional resource from hl7.fhir.uv.cg-incubator. SUSHI cannot set
 # resourceDefinition on instances, so these examples live as JSON in input/examples. Their
