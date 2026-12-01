@@ -7,6 +7,9 @@
 # The R6 core snapshots type id and value elements with FHIRPath system types (e.g. http://hl7.org/fhirpath/System.String) from the fhirpath-types CodeSystem, which R6 publishes as experimental
 Reference to experimental CodeSystem http://hl7.org/fhir/CodeSystem/fhirpath-types|6.0.0-snapshot1
 
+# Template issue, not this IG: the #current template sets the IG parameter path-image-source, which the tools package 1.3.0 does not define yet (https://github.com/HL7/ig-template-base2/issues/59)
+%Unknown code 'path-image-source' in the CodeSystem 'http://hl7.org/fhir/tools/CodeSystem/ig-parameters'%
+
 # RefSeq and PharmVar codes cannot be validated because tx.fhir.org has no definition of these external code systems
 A definition for CodeSystem 'http://www.ncbi.nlm.nih.gov/refseq' could not be found, so the code cannot be validated
 A definition for CodeSystem 'http://www.pharmvar.org' could not be found, so the code cannot be validated
@@ -27,6 +30,3 @@ Reference to draft CodeSystem http://hl7.org/fhir/spdx-license%
 Details for #example-sequence-nm0007694-acc matching against profile%
 Details for #replacement matching against profile%
 Details for #replaced matching against profile%
-
-# Template issue, not this IG: the #current template sets the IG parameter path-image-source, which the tools package 1.3.0 does not define yet (https://github.com/HL7/ig-template-base2/issues/59)
-%Unknown code 'path-image-source' in the CodeSystem 'http://hl7.org/fhir/tools/CodeSystem/ig-parameters'%
