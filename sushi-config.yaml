@@ -92,6 +92,18 @@ parameters:
 # │ input/includes. To use a provided input/includes/menu.xml file, delete the "menu"              │
 # │ property below.                                                                                │
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
+pages:
+  index.md:
+    title: Home
+  motivation.md:
+    title: Motivation
+  use-cases.md:
+    title: Use Cases
+  terminology.md:
+    title: Terminology
+  changes.md:
+    title: Change Log
+
 menu:
   Home: index.html
   Guidance:
