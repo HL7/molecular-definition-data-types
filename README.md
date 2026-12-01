@@ -3,6 +3,13 @@ FHIR Implementation guide that defines shared data types for molecular definitio
 
 Build Implementation Guide: https://build.fhir.org/ig/HL7/molecular-definition-data-types/
 
+## Building locally
+Build scripts are not kept in this repository: the IG Publisher reports scripts committed to an IG's repository as an error. Get `_build.sh` / `_build.bat` from https://github.com/HL7/ig-publisher-scripts (they are git-ignored here), or run the IG Publisher directly:
+
+```
+java -jar publisher.jar -ig .
+```
+
 ## Writing Prompt
 The following can be used an AI prompt to review the documentation (make suggestions to improve the prompt):
 

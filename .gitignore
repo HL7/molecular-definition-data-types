@@ -5,3 +5,10 @@ Thumbs.db
 /output
 /temp
 /template
+# Build scripts: get them from https://github.com/HL7/ig-publisher-scripts
+/_build.bat
+/_build.sh
+/_genonce.*
+/_gencontinuous.*
+/_updatePublisher.*
+/build-local-tx.sh
