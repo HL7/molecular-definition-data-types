@@ -4,6 +4,7 @@ Description: "Haplotype profile of MolecularDefinition Resource"
 Id: haplotype
 
 * ^experimental = true // more discussion and modeling work are still needed
+* insert DraftFMM1
 
 * type MS
 * type 1..1

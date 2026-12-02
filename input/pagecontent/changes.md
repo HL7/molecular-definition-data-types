@@ -1,8 +1,8 @@
 This page lists the changes in each version of the Molecular Definition Implementation Guide for Molecular Data Types, sorted by severity.
 
-### Informative Ballot (version 1.0.0-ballot2)
+### STU 1 Ballot (version 1.0.0-ballot1)
 
-This is the first publication of this implementation guide. Version 1.0.0-ballot1 was reserved for a September 2025 ballot that did not take place. The changes below are relative to the earlier development versions of this guide (CI builds). They were developed in Clinical Genomics work group sessions and have no Jira ticket.
+This is the first publication of this implementation guide. The changes below are relative to the earlier development versions of this guide (CI builds). They were developed in Clinical Genomics work group sessions and have no Jira ticket.
 
 #### Non-compatible Changes
 

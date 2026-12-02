@@ -3,6 +3,7 @@ Parent: MolecularDefinition
 Description: "Allele profile of the MolecularDefinition resource."
 Id: allele
 * ^experimental = true //needs to be true since the parent is experimental
+* insert DraftFMM1
 
 * type MS
 * type 1..1

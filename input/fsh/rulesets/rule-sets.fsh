@@ -36,3 +36,8 @@ RuleSet: SetLiteralBindings
 * representation.literal.value ^binding.additional[+].key = "AminoAcid3LetterAmbiguous"
 * representation.literal.value ^binding.additional[=].purpose = #extensible
 * representation.literal.value ^binding.additional[=].valueSet = "http://hl7.org/fhir/uv/cg-incubator/ValueSet/amino-acid-3letter-ambiguous"
+
+RuleSet: DraftFMM1
+* ^status = #draft
+* ^extension[http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status].valueCode = #draft
+* ^extension[http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm].valueInteger = 1
