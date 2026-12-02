@@ -4,6 +4,7 @@ Description: "Sequence profile of MolecularDefinition"
 Id: sequence
 
 * ^experimental = true //needs to be true since the parent is experimental
+* insert DraftFMM1
 
 * type MS
 * type 1..1

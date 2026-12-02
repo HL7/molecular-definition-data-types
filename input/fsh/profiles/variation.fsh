@@ -4,6 +4,7 @@ Description: "Variation profile of the MolecularDefinition resource."
 Id: variation
 
 * ^experimental = true //needs to be true since the parent is experimental
+* insert DraftFMM1
 
 * type MS
 * type 1..1

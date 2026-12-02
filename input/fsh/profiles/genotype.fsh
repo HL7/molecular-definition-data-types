@@ -4,6 +4,7 @@ Description: "Genotype profile of MolecularDefinition"
 Id: genotype
 
 * ^experimental = true // more discussion and modeling work are still needed
+* insert DraftFMM1
 
 * type MS
 * type 1..1
