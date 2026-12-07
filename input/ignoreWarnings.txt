@@ -10,8 +10,14 @@ Reference to experimental CodeSystem http://hl7.org/fhir/CodeSystem/fhirpath-typ
 # Terminology server issue, not this IG: tx.fhir.org resolves PharmVar to a content=not-present stub on tx-nordics and reports every code as unknown (tx-nordics itself says the code cannot be validated)
 %Unknown code 'PV00076' in the CodeSystem 'http://www.pharmvar.org'%
 
+# Terminology server issue, not this IG (FHIRsmith#498): tx-nordics' answer to tx.fhir.org's $lookup for PharmVar, attached to the annotated "Unknown code" errors
+%A usable code system with URL http://www.pharmvar.org|1.0.0 could not be resolved%
+
 # Terminology server issue, not this IG: tx.fhir.org resolves RefSeq to a content=not-present stub on tx-nordics and reports every code as unknown (tx-nordics itself says the code cannot be validated)
 %Unknown code 'NG_008384.3' in the CodeSystem 'http://www.ncbi.nlm.nih.gov/refseq'%
+
+# Terminology server issue, not this IG (FHIRsmith#498): tx-nordics' answer to tx.fhir.org's $lookup for RefSeq, attached to the annotated "Unknown code" errors
+%A usable code system with URL http://www.ncbi.nlm.nih.gov/refseq|2.0.1 could not be resolved%
 
 # eld-31 fires on MolecularDefinition.language, whose additional binding is inherited without a key from the R6 core (Resource.language); all additional bindings defined by this IG have keys
 Constraint failed: eld-31: 'additionalBindings should have a key (key.exists())' at %
