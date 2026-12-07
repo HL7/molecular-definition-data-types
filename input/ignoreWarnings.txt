@@ -7,10 +7,10 @@
 # The R6 core snapshots type id and value elements with FHIRPath system types (e.g. http://hl7.org/fhirpath/System.String) from the fhirpath-types CodeSystem, which R6 publishes as experimental
 Reference to experimental CodeSystem http://hl7.org/fhir/CodeSystem/fhirpath-types|6.0.0-snapshot1
 
-# Terminology server issue, not this IG: tx.fhir.org routes PharmVar to tx-nordics, which holds only a content=not-present stub of that code system and still reports the code as unknown
+# Terminology server issue, not this IG: tx.fhir.org resolves PharmVar to a content=not-present stub on tx-nordics and reports every code as unknown (tx-nordics itself says the code cannot be validated)
 %Unknown code 'PV00076' in the CodeSystem 'http://www.pharmvar.org'%
 
-# Terminology server issue, not this IG: tx.fhir.org routes RefSeq to tx-nordics, which holds only a content=not-present stub of that code system and still reports the code as unknown
+# Terminology server issue, not this IG: tx.fhir.org resolves RefSeq to a content=not-present stub on tx-nordics and reports every code as unknown (tx-nordics itself says the code cannot be validated)
 %Unknown code 'NG_008384.3' in the CodeSystem 'http://www.ncbi.nlm.nih.gov/refseq'%
 
 # eld-31 fires on MolecularDefinition.language, whose additional binding is inherited without a key from the R6 core (Resource.language); all additional bindings defined by this IG have keys
