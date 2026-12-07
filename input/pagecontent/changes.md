@@ -6,7 +6,7 @@ This is the first publication of this implementation guide. The changes below ar
 
 #### Non-compatible Changes
 
-* MolecularDefinition was part of FHIR R6 core up to 6.0.0-ballot3 and is now an additional resource of the [Clinical Genomics Incubator Implementation Guide](https://build.fhir.org/ig/HL7/cg-incubator/). The profiles are based on that resource, and all examples declare its `resourceDefinition` (applied [here](artifacts.html))
+* MolecularDefinition was part of FHIR R6 core up to 6.0.0-ballot3 and is now an additional resource of the [Clinical Genomics Incubator Implementation Guide](https://hl7.org/fhir/uv/cg-incubator/1.0.0-202701-ballot/). The profiles are based on that resource, and all examples declare its `resourceDefinition` (applied [here](artifacts.html))
 * Removed the CodeSystems and ValueSets of this guide. The profiles bind to the terminology of the Clinical Genomics Incubator Implementation Guide, which took over and extended these code systems; the encoding codes were mapped one to one (e.g. `nucleotide-dna-1letter-unambiguous` is now `nuc-dna-1-noamb`) (applied [here](terminology.html))
 
 #### Non-substantive Changes
