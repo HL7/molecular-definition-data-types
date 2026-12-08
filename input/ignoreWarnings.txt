@@ -7,17 +7,9 @@
 # The R6 core snapshots type id and value elements with FHIRPath system types (e.g. http://hl7.org/fhirpath/System.String) from the fhirpath-types CodeSystem, which R6 publishes as experimental
 Reference to experimental CodeSystem http://hl7.org/fhir/CodeSystem/fhirpath-types|6.0.0-snapshot1
 
-# Terminology server issue, not this IG (FHIRsmith#498): tx-nordics lists PharmVar as supported in its TerminologyCapabilities (content=not-present) but cannot validate its codes, so tx.fhir.org reports every PharmVar code as unknown
-%Unknown code 'PV00076' in the CodeSystem 'http://www.pharmvar.org'%
-
-# Terminology server issue, not this IG (FHIRsmith#498): tx-nordics' answer to tx.fhir.org's $lookup for PharmVar, attached to the annotated "Unknown code" errors
-%A usable code system with URL http://www.pharmvar.org|1.0.0 could not be resolved%
-
-# Terminology server issue, not this IG (FHIRsmith#498): tx-nordics lists RefSeq as supported in its TerminologyCapabilities (content=not-present) but cannot validate its codes, so tx.fhir.org reports every RefSeq code as unknown
-%Unknown code 'NG_008384.3' in the CodeSystem 'http://www.ncbi.nlm.nih.gov/refseq'%
-
-# Terminology server issue, not this IG (FHIRsmith#498): tx-nordics' answer to tx.fhir.org's $lookup for RefSeq, attached to the annotated "Unknown code" errors
-%A usable code system with URL http://www.ncbi.nlm.nih.gov/refseq|2.0.1 could not be resolved%
+# RefSeq and PharmVar codes cannot be validated because tx.fhir.org has no definition of these external code systems
+A definition for CodeSystem 'http://www.ncbi.nlm.nih.gov/refseq' could not be found, so the code cannot be validated
+A definition for CodeSystem 'http://www.pharmvar.org' could not be found, so the code cannot be validated
 
 # eld-31 fires on MolecularDefinition.language, whose additional binding is inherited without a key from the R6 core (Resource.language); all additional bindings defined by this IG have keys
 Constraint failed: eld-31: 'additionalBindings should have a key (key.exists())' at %
