@@ -7,13 +7,13 @@
 # The R6 core snapshots type id and value elements with FHIRPath system types (e.g. http://hl7.org/fhirpath/System.String) from the fhirpath-types CodeSystem, which R6 publishes as experimental
 Reference to experimental CodeSystem http://hl7.org/fhir/CodeSystem/fhirpath-types|6.0.0-snapshot1
 
-# Terminology server issue, not this IG: tx.fhir.org resolves PharmVar to a content=not-present stub on tx-nordics and reports every code as unknown (tx-nordics itself says the code cannot be validated)
+# Terminology server issue, not this IG (FHIRsmith#498): tx-nordics lists PharmVar as supported in its TerminologyCapabilities (content=not-present) but cannot validate its codes, so tx.fhir.org reports every PharmVar code as unknown
 %Unknown code 'PV00076' in the CodeSystem 'http://www.pharmvar.org'%
 
 # Terminology server issue, not this IG (FHIRsmith#498): tx-nordics' answer to tx.fhir.org's $lookup for PharmVar, attached to the annotated "Unknown code" errors
 %A usable code system with URL http://www.pharmvar.org|1.0.0 could not be resolved%
 
-# Terminology server issue, not this IG: tx.fhir.org resolves RefSeq to a content=not-present stub on tx-nordics and reports every code as unknown (tx-nordics itself says the code cannot be validated)
+# Terminology server issue, not this IG (FHIRsmith#498): tx-nordics lists RefSeq as supported in its TerminologyCapabilities (content=not-present) but cannot validate its codes, so tx.fhir.org reports every RefSeq code as unknown
 %Unknown code 'NG_008384.3' in the CodeSystem 'http://www.ncbi.nlm.nih.gov/refseq'%
 
 # Terminology server issue, not this IG (FHIRsmith#498): tx-nordics' answer to tx.fhir.org's $lookup for RefSeq, attached to the annotated "Unknown code" errors
