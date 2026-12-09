@@ -16,3 +16,6 @@ Constraint failed: eld-31: 'additionalBindings should have a key (key.exists())'
 
 # The spdx-license CodeSystem is published as draft in the R6 core; this IG only uses its license code CC0-1.0
 Reference to draft CodeSystem http://hl7.org/fhir/spdx-license%
+
+# Publisher issue, not this IG (fhir-ig-publisher#1515, fix in #1516, https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/onload.2Fonchange.20in.20base2.20is.20generating.20warnings.20with.203.2E0.2E10): since 3.0.10 the language redirect pages and the search form are checked for the template footer, which they don't have
+%The html must include a div with an attribute igtool="footer" that marks the footer in the template%
